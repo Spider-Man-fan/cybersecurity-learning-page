@@ -355,6 +355,10 @@ footer {
   text-align: center;
 }
 
+footer a {
+  color: var(--cyan);
+}
+
 @media (max-width: 800px) {
   .nav-links {
     display: none;
