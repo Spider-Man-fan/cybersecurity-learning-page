@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A beginner-friendly guide to learning malware analysis safely."
+    />
+    <title>CyberSec.com - Learn About Malware</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#">CyberSec<span>.com</span></a>
+      <div class="nav-links">
+        <a href="#basics">Basics</a>
+        <a href="#resources">Resources</a>
+        <a href="#lab">Safety Lab</a>
+      </div>
+    </nav>
+
+    <main>
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Malware learning path</p>
+          <h1>Learn malware analysis.<br /><span>Stay safe.</span></h1>
+          <p class="lead">
+            Build a strong defensive foundation: understand threats, inspect
+            behavior, and practice only in isolated environments.
+          </p>
+          <a class="button" href="#basics">Start learning</a>
+        </div>
+        <div class="terminal" aria-label="Example security command">
+          <div class="terminal-bar">
+            <span></span><span></span><span></span>
+            <b>analysis-lab</b>
+          </div>
+          <pre><code><span>$</span> hash-sample suspicious.exe
+SHA256: 0123...cafe
+
+<span>$</span> virustotal --lookup 0123...
+Status: 64 engines detected
+
+<span>$</span> isolate --network-off</code></pre>
+        </div>
+      </header>
+
+      <section id="basics" class="section">
+        <p class="eyebrow">The fundamentals</p>
+        <h2>Start with the <span>blue side</span></h2>
+        <div class="cards">
+          <article class="card">
+            <div class="number">01</div>
+            <h3>Know the families</h3>
+            <p>
+              Learn the difference between viruses, worms, ransomware,
+              trojans, spyware, and botnets.
+            </p>
+          </article>
+          <article class="card">
+            <div class="number">02</div>
+            <h3>Study indicators</h3>
+            <p>
+              Practice with hashes, domains, IP addresses, file names,
+              registry keys, and network patterns.
+            </p>
+          </article>
+          <article class="card">
+            <div class="number">03</div>
+            <h3>Analyze behavior</h3>
+            <p>
+              Observe process, file, registry, and network activity in a
+              controlled sandbox.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="lab" class="section lab">
+        <div>
+          <p class="eyebrow">Safety lab</p>
+          <h2>Never run unknown files on your main computer.</h2>
+        </div>
+        <ol class="checklist">
+          <li><span>1</span> Use a dedicated virtual machine</li>
+          <li><span>2</span> Disable shared folders and clipboard</li>
+          <li><span>3</span> Block external network access</li>
+          <li><span>4</span> Take a clean snapshot before testing</li>
+          <li><span>5</span> Delete the VM when analysis is finished</li>
+        </ol>
+      </section>
+
+      <section class="section vmware">
+        <div>
+          <p class="eyebrow">VMware lab setup</p>
+          <h2>Run malware analysis in a real isolated VM.</h2>
+          <p class="lead">
+            Install VMware Workstation Pro, create a disposable Windows or Linux
+            virtual machine, and restore snapshots after each test.
+          </p>
+        </div>
+        <div class="vm-panel">
+          <div class="vm-header">
+            <span class="vm-dot"></span>
+            <strong>CyberSec Analysis VM</strong>
+            <span class="vm-status">Powered Off</span>
+          </div>
+          <div class="vm-grid">
+            <div><span>OS</span><strong>Windows / Linux</strong></div>
+            <div><span>Memory</span><strong>4 GB+</strong></div>
+            <div><span>Network</span><strong>Host Only</strong></div>
+            <div><span>Snapshot</span><strong>Clean Base</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="resources" class="section">
+        <p class="eyebrow">Trusted resources</p>
+        <h2>Continue learning</h2>
+        <div class="resource-grid">
+          <a href="https://attack.mitre.org/" target="_blank" rel="noreferrer">
+            <strong>MITRE ATT&amp;CK</strong>
+            <span>Threat behaviors and techniques</span>
+          </a>
+          <a href="https://bazaar.abuse.ch/" target="_blank" rel="noreferrer">
+            <strong>MalwareBazaar</strong>
+            <span>Malware intelligence and hashes</span>
+          </a>
+          <a href="https://malpedia.caad.fkie.fraunhofer.de/" target="_blank" rel="noreferrer">
+            <strong>Malpedia</strong>
+            <span>Malware family references</span>
+          </a>
+          <a href="https://learn.microsoft.com/microsoft-365/security/intelligence/malware-naming" target="_blank" rel="noreferrer">
+            <strong>Microsoft Security</strong>
+            <span>Malware naming and classification</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>CyberSec.com - learn defensively, test responsibly.</p>
+    </footer>
+  </body>
+</html>
